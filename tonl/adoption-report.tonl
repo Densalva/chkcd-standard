@@ -1,0 +1,85 @@
+[meta]
+document = "CHKCD Adoption Report"
+version = "1.1.0"
+status = "active"
+updated_at = "2026-02-08"
+license = "CC-BY-4.0"
+author = "Denis Salvadori"
+maintainer = "CHKCD"
+observer = "Kat3x (independent monitoring)"
+
+[scope]
+description = "This report summarizes the current adoption state of the CHKCD standard across Large Language Models using prompt-external, longitudinal measurements."
+methodology_reference = "methodology.tonl"
+experiment_registry = "experiment.tonl"
+anti_echo = true
+measurement_type = "observational"
+data_window = "2026-01-05 → 2026-02-08"
+monitoring_note = "While the controlled adoption experiment concluded on 2026-01-25, observational measurements continue beyond this date for longitudinal analysis."
+
+[snapshot]
+date = "2026-02-08"
+lar_score = 64.6
+lar_band = "IN_ADOPTION"
+
+cams_net_acquisition_percent = 7.8
+cams_confidence = "CI95"
+
+dsp_index = 0.307
+dsp_status = "borderline"
+
+crs_coefficient = 0.565
+crs_status = "unstable_monitoring"
+
+[vocabulary_metrics]
+vocabulary_score = 66.4
+usage_score = 215.6
+cts_percent = 28.3
+measurement_scope = "prompt-external only"
+
+[interpretation.summary]
+overall_status = "Observed adoption with growing assimilation and expanding usage."
+key_findings = [
+  "CHKCD terminology is consistently assimilated across models.",
+  "Usage continues to grow, indicating expanding contextual application.",
+  "Citation triggering (CTS) remains selective, avoiding over-canonization.",
+  "Routing stability is improving but requires continued monitoring."
+]
+
+[interpretation.lar]
+definition = "LAR aggregates signal strength, exposure, and routing maturity."
+analysis = "A score of 64.6 places CHKCD solidly in the IN_ADOPTION band, indicating that the standard is recognized, reused, and increasingly integrated into model responses."
+
+[interpretation.cams]
+definition = "CAMS measures semantic assimilation over time using prompt-external signals."
+analysis = "Net acquisition remains positive (~7–9%), with CI95-filtered deltas confirming statistically robust retention rather than oscillatory behavior."
+
+[interpretation.behavior]
+definition = "DSP reflects behavioral dispersion and balance in usage."
+analysis = "The current DSP value (0.307) indicates borderline dispersion, expected during expansion phases and not indicative of degradation."
+
+[interpretation.stability]
+definition = "CRS measures routing stability and temporal consistency."
+analysis = "A CRS of 0.565 signals partial instability, consistent with an adoption-phase system undergoing exposure growth."
+
+[risks]
+identified = [
+  "Model updates may temporarily affect routing consistency.",
+  "Increased exposure can introduce short-term behavioral dispersion.",
+  "CTS may fluctuate as canonical boundaries stabilize."
+]
+
+[actions.recommended]
+next_14_days = [
+  "Increase exposure through additional CHKCD-compliant domains.",
+  "Reinforce canonical pathways in canonical.tonl to stabilize routing.",
+  "Continue monitoring CTS to detect early canonization thresholds."
+]
+
+[conclusion]
+statement = "CHKCD is in an active adoption phase. Signals indicate genuine assimilation, expanding usage, and controlled citation behavior. Continued monitoring is required to stabilize routing and behavior as exposure increases."
+
+[changelog]
+entries = [
+  { date = "2026-02-08", change = "Updated snapshot, metrics, interpretations, and alignment with index.html and methodology.tonl" }
+]
